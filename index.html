@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — Veto</title>
+  <style>
+    :root { color-scheme: light dark; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 36px 20px 72px;
+      line-height: 1.65;
+    }
+    h1 { font-size: 1.9rem; margin-bottom: 0.25rem; }
+    h2 { font-size: 1.2rem; margin-top: 1.8rem; }
+    .meta { opacity: 0.72; font-size: 0.9rem; margin-bottom: 2rem; }
+    code { padding: 2px 6px; border-radius: 4px; background: rgba(127,127,127,0.16); }
+    hr { margin: 2.5rem 0; border: 0; border-top: 1px solid rgba(127,127,127,0.25); }
+  </style>
+</head>
+<body>
+  <h1>Privacy Policy — Veto</h1>
+  <p class="meta">Developer: NuviApps · Package: <code>nuviapps.co.veto</code> · Last updated: December 5, 2026</p>
+
+  <p><strong>Veto</strong> is a 100% local, privacy-first strict app blocker for Android. Everything runs exclusively on your device.</p>
+
+  <h2>1. No Data Collection or Transmission</h2>
+  <ul>
+    <li>Veto does <strong>not</strong> collect, store remotely, sell, or share any personal data, app usage logs, analytics, crash telemetry, or advertising identifiers.</li>
+    <li>Veto requires <strong>no account</strong>, uses <strong>no cloud servers</strong>, and contains <strong>no ads</strong>.</li>
+    <li>All rules, usage counters, Strict Mode commitments, and language preferences remain strictly in local device storage (SQLite &amp; SharedPreferences).</li>
+  </ul>
+
+  <h2>2. Android Permissions &amp; AccessibilityService Disclosure</h2>
+  <ul>
+    <li><strong>AccessibilityService API (<code>BIND_ACCESSIBILITY_SERVICE</code>):</strong> Used solely to detect the currently active foreground app package so Veto can enforce your configured daily quotas, schedules, and focus timers, and prevent bypassing Settings or uninstalling Veto while Strict Mode is active. Veto never reads passwords, messages, form inputs, or personal content, and never transmits any accessibility data off your device.</li>
+    <li><strong>Usage Access (<code>PACKAGE_USAGE_STATS</code>):</strong> Used locally to compute today's screen time for the apps you explicitly select in your rules.</li>
+    <li><strong>Installed Apps List (<code>QUERY_ALL_PACKAGES</code>):</strong> Used locally so you can choose which installed apps to include in your blocking rules.</li>
+    <li><strong>Display Over Other Apps (<code>SYSTEM_ALERT_WINDOW</code>):</strong> Used to show the blocking overlay and grace-time button when a limit is reached.</li>
+    <li><strong>Device Administrator (<code>BIND_DEVICE_ADMIN</code>):</strong> Optional; enabled only if you choose to block uninstalling Veto during an active Strict Mode commitment.</li>
+    <li><strong>Notifications (<code>POST_NOTIFICATIONS</code>):</strong> Used locally to show preventive warnings and grace-period countdowns.</li>
+  </ul>
+
+  <h2>3. Deleting Your Data</h2>
+  <p>You are in complete control of your data. You may delete any rule inside Veto, clear app storage, or uninstall the app (once any active Strict Mode timer has expired) to permanently erase all local data.</p>
+
+  <h2>4. Contact</h2>
+  <p>For privacy questions or support, open an issue at <a href="https://github.com/AlexDotel/veto-privacy/issues">github.com/AlexDotel/veto-privacy/issues</a>.</p>
+
+  <hr />
+
+  <h1>Política de Privacidad — Veto</h1>
+  <p class="meta">Desarrollador: NuviApps · Paquete: <code>nuviapps.co.veto</code> · Última actualización: 5 de diciembre de 2026</p>
+
+  <p><strong>Veto</strong> es un bloqueador estricto de aplicaciones 100% local para Android diseñado con privacidad por defecto.</p>
+  <ul>
+    <li><strong>Cero recolección de datos:</strong> Veto no recopila, transmite, vende ni comparte datos personales, historial de uso, analíticas ni anuncios. No usa cuentas ni servidores externos.</li>
+    <li><strong>Uso de AccessibilityService:</strong> Se emplea únicamente en local para detectar la app en primer plano, aplicar tus cuotas/horarios y proteger los Ajustes durante el Modo Estricto. Nunca lee contraseñas, mensajes ni contenido personal.</li>
+    <li><strong>Permisos de Uso y Apps instaladas:</strong> Se utilizan exclusivamente dentro del teléfono para mostrar tu lista de apps y calcular el tiempo diario consumido en tus reglas.</li>
+    <li><strong>Eliminación total:</strong> Puedes eliminar reglas en cualquier momento o desinstalar la app (al finalizar el Modo Estricto) para borrar todos los datos locales.</li>
+  </ul>
+</body>
+</html>
